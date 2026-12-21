@@ -3,7 +3,7 @@
 # Hi, I'm Omar Salah 👋
 
 <a href="https://github.com/umarsalah">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=FullStack+Software +Engineer;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+React+%E2%80%A2+AWS;Building+AI-powered+products+that+ship" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Full-Stack+Software+Engineer;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+React+%E2%80%A2+AWS;Building+AI-powered+products+that+ship" alt="Typing intro" />
 </a>
 
 <p>
