@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/omar-s-o-salah-1575351b9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/umarsalah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Based_in-Malm%C3%B6%2C_Sweden-FECC02?style=for-the-badge&logoColor=white" alt="Based in Malmö, Sweden" />
 </p>
 
@@ -61,6 +61,6 @@ I'm a computer engineer who designs and builds backend-heavy, cloud-native produ
 
 <div align="center">
 
-💬 **Happy to talk about system design, Node.js architecture or AI products.** [Connect with me on LinkedIn](https://www.linkedin.com/in/omar-s-o-salah-1575351b9/).
+💬 **Happy to talk about system design, Node.js architecture or AI products.** [Connect with me on LinkedIn](https://www.linkedin.com/in/umarsalah/).
 
 </div>
