@@ -1,98 +1,66 @@
-# HI EVERYONE  <img src="https://media0.giphy.com/media/26ufn24Onjz8w7NxS/200w.gif" height="30" width="30px"> 
+<div align="center">
 
+# Hi, I'm Omar Salah 👋
 
-![](https://camo.githubusercontent.com/992babdffd8c74a1502de375fbdf7e4d54773242/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f53576f536b4e36447854737a71494b4571762f67697068792e676966)
+<a href="https://github.com/umarsalah">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Solution+Architect+%26+Senior+Full-Stack+Engineer;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+React+%E2%80%A2+AWS;Building+AI-powered+products+that+ship" alt="Typing intro" />
+</a>
 
-### 🤵 About Me:
-***
-<p align="center">
-<a href="https://www.linkedin.com/in/omar-s-o-salah-1575351b9/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="apoorvtyagi" height="20" width="20" /></a>&nbsp;
+<p>
+  <a href="https://www.linkedin.com/in/omar-s-o-salah-1575351b9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Malm%C3%B6%2C_Sweden-FECC02?style=for-the-badge&logoColor=white" alt="Based in Malmö, Sweden" />
 </p>
-<br />
 
-- 🏦 Computer Engineer  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-- 🤔 I use daily `.js`,`typescript`,`nestJs`,`react`,`express.js`
-- 🌱 I’m currently working NodeJS `nestjs`,Angular and ReactJS
-- 💬 Talk to me about anything you need help in !
-
-<p align="center">
-<img src="https://iconape.com/wp-content/files/ez/353342/svg/javascript-seeklogo.com.svg" alt="JS" width="45" height="50"/> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/1200px-Typescript_logo_2020.svg.png" alt="typescript" width="35" height="50"/> 
-<img src="https://seeklogo.com/images/N/nodejs-logo-FBE122E377-seeklogo.com.png" alt="NODE" width="35" height="50"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" alt="NODE" width="180" height="75"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png" alt="React" width="50" height="50"/>
-<img src="https://seeklogo.com/images/R/redux-logo-9CA6836C12-seeklogo.com.png" alt="Redux" width="50" height="50"/>
-<img src="https://cdn.worldvectorlogo.com/logos/angular-icon.svg" alt="REACT" width="50" height="50"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/745px-Postgresql_elephant.svg.png" alt="PostgreSQL" width="50" height="50"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/1024px-Amazon_Web_Services_Logo.svg.png" alt="AWS" width="50" height="50"/>
-<img src="https://gocode.colorado.gov/wp-content/uploads/2020/11/MongoDB-sm-logo-500x400.gif" alt="MongoDP" width="80" height="80"/>
-<img src="https://cdn.worldvectorlogo.com/logos/java.svg" alt="java" width="60" height="60"/> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1024px-Python-logo-notext.svg.png" alt="python" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="GIT" width="45" height="45"/> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/CSS.3.svg/1200px-CSS.3.svg.png" alt="css" width="30" height="50"/> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/HTML5_logo_black.svg/1200px-HTML5_logo_black.svg.png" alt="css" width="45" height="50"/> 
-<img src="https://miro.medium.com/max/1000/1*h_CznXmrISfTT_dzNyM6bg.png" alt="API" width="45" height="45"/>
-
-
-</p>
-<br />
+</div>
 
 ---
-### 🐱My Github stats:
-<br />
 
+## 🧑‍💻 About me
 
+I'm a computer engineer who designs and builds backend-heavy, cloud-native products, from the database schema and APIs up to the frontend. These days I work as a **Solution Architect at [Upshifters](https://upshifters.me)**, where I own the application architecture and system design for three product squads.
 
+- 🏗️ **Architecture & system design.** I turn fuzzy product ideas into clear designs that teams can build on: data models, service boundaries and API contracts.
+- 🤖 **AI in production.** I work on LLM and RAG integrations and on real-time AI voice agents that handle parallel calls.
+- 📈 **Ad-tech & analytics.** I designed and built *Ads Intelligence* end to end (schema, APIs and UI) for our campaign platform, and I work on our social analytics product.
+- 🤝 **Leading through design.** I set the technical direction and other developers build on it. I care about clean code, good reviews and shipping on time.
+- 🌍 Originally from Palestine, now living in Malmö 🇸🇪
 
-<br />
+## 🚀 What I've been building
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=umarsalah&layout=compact&text_color=daf7dc&bg_color=151515)](https://github.com/umarsalah/github-readme-stats)
+| Product | What it is | My role |
+|---|---|---|
+| **Risilio** | AI calling platform with voice agents | Architecture & system design owner |
+| **AdVairon** | Ad campaign platform (Campaign Builder, Ads Intelligence) | Designed and built Ads Intelligence V1 |
+| **Upshifters Analytics** | Social media analytics web app | Backend & frontend development |
+| **BOKA / Monmedx** | Products at Dash (2022–2024) | Full-stack engineer |
 
+## 🛠️ Tech stack
 
-<br />
-<!--START_SECTION:waka-->
+**Languages & frameworks**
 
-***I'm an Evening person 🦉*** 
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,react,nextjs,angular,graphql,python&perline=10" alt="Languages and frameworks" />
+</p>
 
-```text
-🌞 Morning    41 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.65% 
-🌆 Daytime    83 commits     ██████░░░░░░░░░░░░░░░░░░░   25.62% 
-🌃 Evening    172 commits    █████████████░░░░░░░░░░░░   53.09% 
-🌙 Night      28 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   8.64%
+**Cloud, data & DevOps**
 
-```
-📅 **I'm Most Productive on Tuesday and Wednesday** 
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,postgres,mongodb,redis,docker,terraform,githubactions,git,linux&perline=10" alt="Cloud, data and DevOps" />
+</p>
 
-```text
-Monday              ████░░░░░░░░░░░░░░░░░░░░░     10.71 % 
-Tuesday             ████████░░░░░░░░░░░░░░░░░     25.82 % 
-Wednesday           ██████░░░░░░░░░░░░░░░░░░░     22.35 % 
-Thursday            █░░░░░░░░░░░░░░░░░░░░░░░░     4.76  % 
-Friday              █░░░░░░░░░░░░░░░░░░░░░░░░     8.44  % 
-Saturday            ████░░░░░░░░░░░░░░░░░░░░░     10.81 % 
-Sunday              ███████░░░░░░░░░░░░░░░░░░     15.55 %
+**Also comfortable with:** REST & GraphQL API design · microservices · AWS Lambda, ECS, EC2, AppSync, RDS · CI/CD · LLM / RAG integrations
 
-```
+## 📊 GitHub activity
 
-<br />
-
-<!--END_SECTION:waka-->
-
-⏳ **Year Progress** { █████▁▁▁▁ } 35.00 % as on ⏰ 25-03-2022.
-
-<br />
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=umarsalah&show_icons=true&hide_border=true&theme=github_dark&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarsalah&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" />
+</p>
 
 ---
-<p align="center">
-   <img src="https://media.giphy.com/media/f9XgHHnPnDjOF1hWpl/giphy.gif" />
-   </p>
-   
-   
-<br />
 
-<h1 align='center'>⚡️<i>Stay awesome!</i>⚡️</h1>
+<div align="center">
 
-### 😜Here's a Joke for you:
-<img src="https://readme-jokes.vercel.app/api" alt="Jokes Card" />
+💬 **Happy to talk about system design, Node.js architecture or AI products.** [Connect with me on LinkedIn](https://www.linkedin.com/in/omar-s-o-salah-1575351b9/).
 
-----
+</div>
