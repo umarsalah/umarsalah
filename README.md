@@ -3,7 +3,7 @@
 # Hi, I'm Omar Salah 👋
 
 <a href="https://github.com/umarsalah">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Full-Stack+Engineer;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+React+%E2%80%A2+AWS;Building+AI-powered+products+that+ship" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=FullStack Software +Engineer;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+React+%E2%80%A2+AWS;Building+AI-powered+products+that+ship" alt="Typing intro" />
 </a>
 
 <p>
@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 About me
 
-I'm a computer engineer who designs and builds backend-heavy, cloud-native products, from the database schema and APIs up to the frontend. These days I work as a **Solution Architect at [Upshifters](https://upshifters.me)**, where I own the application architecture and system design for three product squads.
+I'm a computer engineer who designs and builds backend-heavy, cloud-native products, from the database schema and APIs up to the frontend. These days I work as a **Software Engineer at [Upshifters](https://upshifters.me)**, where I own the application architecture and system design for three product squads.
 
 - 🏗️ **Architecture & system design.** I turn fuzzy product ideas into clear designs that teams can build on: data models, service boundaries and API contracts.
 - 🤖 **AI in production.** I work on LLM and RAG integrations and on real-time AI voice agents that handle parallel calls.
